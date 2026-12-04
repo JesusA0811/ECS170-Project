@@ -1,0 +1,14 @@
+Parameter,Value
+Model,3-Layer GCN
+Input Dimension,3703
+Hidden Dimension,16
+Output Dimension,6
+Epochs,200
+Learning Rate,0.01
+Dropout Rate,0.5
+Weight Decay,0.0005
+Optimizer,Adam
+Loss Function,Cross Entropy
+Activation Function,ReLU
+Device,cpu
+Random Seed,43
